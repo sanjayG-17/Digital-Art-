@@ -1,0 +1,54 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.example:DigitalArt >-----------------------
+[INFO] Building DigitalArt 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ DigitalArt ---
+[INFO] Deleting C:\Users\sanja\Downloads\DigitalArt\DigitalArt\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ DigitalArt ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ DigitalArt ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 51 source files with javac [debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[3,39] cannot find symbol
+  symbol:   class UserService
+  location: package com.example.DigitalArt.Services
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[20,19] cannot find symbol
+  symbol:   class UserService
+  location: class com.example.DigitalArt.Controller.AuthController
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[17,1] cannot find symbol
+  symbol:   class UserService
+  location: class com.example.DigitalArt.Controller.AuthController
+[INFO] 3 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.983 s
+[INFO] Finished at: 2026-02-19T12:22:42+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project DigitalArt: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[3,39] cannot find symbol
+[ERROR]   symbol:   class UserService
+[ERROR]   location: package com.example.DigitalArt.Services
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[20,19] cannot find symbol
+[ERROR]   symbol:   class UserService
+[ERROR]   location: class com.example.DigitalArt.Controller.AuthController
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/AuthController.java:[17,1] cannot find symbol
+[ERROR]   symbol:   class UserService
+[ERROR]   location: class com.example.DigitalArt.Controller.AuthController
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

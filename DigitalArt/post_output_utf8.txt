@@ -1,0 +1,137 @@
+﻿curl.exe : Note: 
+Unnecessary use of 
+-X or --request, 
+POST is already 
+inferred.
+At line:1 char:1
++ curl.exe -v -X 
+POST http://localhost
+:8081/api/users/regis
+ter -H "Cont ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Note: U   
+ nnecessa...ready    
+ inferred.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+* Host 
+localhost:8081 was 
+resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % 
+Received % Xferd  
+Average Speed   Time 
+   Time     Time  
+Current
+                     
+            Dload  
+Upload   Total   
+Spent    Left  Speed
+
+  0     0    0     0 
+   0     0      0    
+  0 --:--:-- 
+--:--:-- --:--:--    
+ 0*   Trying 
+[::1]:8081...
+* Established 
+connection to 
+localhost (::1 port 
+8081) from ::1 port 
+14600 
+* using HTTP/1.x
+> POST 
+/api/users/register 
+HTTP/1.1
+
+> Host: 
+localhost:8081
+
+> User-Agent: 
+curl/8.16.0
+
+> Accept: */*
+
+> Content-Type: 
+application/json
+
+> Content-Length: 2
+
+> 
+
+} [2 bytes data]
+* upload completely 
+sent off: 2 bytes
+< HTTP/1.1 500 
+
+< Vary: Origin
+
+< Vary: Access-Contro
+l-Request-Method
+
+< Vary: Access-Contro
+l-Request-Headers
+
+< X-Content-Type-Opti
+ons: nosniff
+
+< X-XSS-Protection: 0
+
+< Cache-Control: 
+no-cache, no-store, 
+max-age=0, 
+must-revalidate
+
+< Pragma: no-cache
+
+< Expires: 0
+
+< X-Frame-Options: 
+DENY
+
+< Content-Type: 
+application/json
+
+< Transfer-Encoding: 
+chunked
+
+< Date: Wed, 18 Feb 
+2026 05:58:28 GMT
+
+< Connection: close
+
+< 
+
+{ [195 bytes data]
+
+100   191    0   189 
+ 100     2  19506    
+206 --:--:-- 
+--:--:-- --:--:-- 
+21222
+* shutting down 
+connection #0
+Note: Unnecessary 
+use of -X or 
+--request, POST is 
+already inferred.
+* URL rejected: 
+Malformed input to a 
+URL function
+* closing connection 
+#-1
+curl: (3) URL 
+rejected: Malformed 
+input to a URL 
+function
+{"message":"An unexpected error occurred: JSON parse error: Unexpected character ('\\' (code 92)): was expecting double-quote to start field name","timestamp":"2026-02-18T11:28:28.8207664"}

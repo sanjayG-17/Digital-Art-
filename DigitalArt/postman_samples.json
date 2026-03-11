@@ -1,0 +1,66 @@
+{
+  "UserModule": {
+    "Register": {
+      "method": "POST",
+      "url": "http://localhost:8081/api/users/register",
+      "body": {
+        "name": "John Artist",
+        "email": "john@example.com",
+        "password": "password123",
+        "role": "ARTIST"
+      }
+    },
+    "Login": {
+      "method": "POST",
+      "url": "http://localhost:8081/api/users/login",
+      "body": {
+        "email": "john@example.com",
+        "password": "password123"
+      }
+    }
+  },
+  "ArtworkModule": {
+    "AddArtwork": {
+      "method": "POST",
+      "url": "http://localhost:8081/api/artworks",
+      "body": {
+        "title": "Neon Sunset",
+        "description": "A beautiful digital sunset with neon vibes.",
+        "price": 49.99,
+        "imageUrl": "http://example.com/images/sunset.jpg",
+        "artType": "DIGITAL",
+        "userId": 1
+      }
+    },
+    "SearchArtworks": {
+      "method": "GET",
+      "url": "http://localhost:8081/api/artworks/search?keyword=Sunset"
+    }
+  },
+  "OrderModule": {
+    "CreateOrder": {
+      "method": "POST",
+      "url": "http://localhost:8081/api/orders",
+      "body": {
+        "userId": 2,
+        "artworkId": 1
+      }
+    }
+  },
+  "CustomRequestModule": {
+    "CreateRequest": {
+      "method": "POST",
+      "url": "http://localhost:8081/api/custom-requests",
+      "body": {
+        "description": "I want a cyberpunk portrait of my cat.",
+        "budget": 150.0,
+        "userId": 2,
+        "artistId": 1
+      }
+    },
+    "UpdateStatus": {
+      "method": "PATCH",
+      "url": "http://localhost:8081/api/custom-requests/1/status?status=ACCEPTED"
+    }
+  }
+}

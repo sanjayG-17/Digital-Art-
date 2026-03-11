@@ -1,0 +1,74 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.example:DigitalArt >-----------------------
+[INFO] Building DigitalArt 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.2:run (default-cli) > test-compile @ DigitalArt >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ DigitalArt ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ DigitalArt ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ DigitalArt ---
+[INFO] skip non existing resourceDirectory C:\Users\sanja\Downloads\DigitalArt\DigitalArt\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ DigitalArt ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.4.2:run (default-cli) < test-compile @ DigitalArt <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.2:run (default-cli) @ DigitalArt ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.2)
+
+2026-02-18T11:47:14.640+05:30  INFO 20748 --- [DigitalArt] [           main] c.e.DigitalArt.DigitalArtApplication     : Starting DigitalArtApplication using Java 23.0.2 with PID 20748 (C:\Users\sanja\Downloads\DigitalArt\DigitalArt\target\classes started by sanja in C:\Users\sanja\Downloads\DigitalArt\DigitalArt)
+2026-02-18T11:47:14.644+05:30  INFO 20748 --- [DigitalArt] [           main] c.e.DigitalArt.DigitalArtApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-02-18T11:47:15.437+05:30  INFO 20748 --- [DigitalArt] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-18T11:47:15.528+05:30  INFO 20748 --- [DigitalArt] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 4 JPA repository interfaces.
+2026-02-18T11:47:16.078+05:30  INFO 20748 --- [DigitalArt] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-02-18T11:47:16.093+05:30  INFO 20748 --- [DigitalArt] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-18T11:47:16.093+05:30  INFO 20748 --- [DigitalArt] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-02-18T11:47:16.149+05:30  INFO 20748 --- [DigitalArt] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-18T11:47:16.150+05:30  INFO 20748 --- [DigitalArt] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1445 ms
+2026-02-18T11:47:16.297+05:30  INFO 20748 --- [DigitalArt] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-18T11:47:16.347+05:30  INFO 20748 --- [DigitalArt] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-02-18T11:47:16.377+05:30  INFO 20748 --- [DigitalArt] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-18T11:47:16.644+05:30  INFO 20748 --- [DigitalArt] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-18T11:47:16.673+05:30  INFO 20748 --- [DigitalArt] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-18T11:47:17.102+05:30  INFO 20748 --- [DigitalArt] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@118fbaf0
+2026-02-18T11:47:17.104+05:30  INFO 20748 --- [DigitalArt] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-18T11:47:17.157+05:30  WARN 20748 --- [DigitalArt] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-18T11:47:17.176+05:30  INFO 20748 --- [DigitalArt] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-18T11:47:18.159+05:30  INFO 20748 --- [DigitalArt] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-18T11:47:18.292+05:30  INFO 20748 --- [DigitalArt] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-18T11:47:18.670+05:30  WARN 20748 --- [DigitalArt] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-18T11:47:18.687+05:30  WARN 20748 --- [DigitalArt] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 67f2a14a-6da6-4300-8cde-8e157aa305b6
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-02-18T11:47:18.702+05:30  INFO 20748 --- [DigitalArt] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-02-18T11:47:19.228+05:30  INFO 20748 --- [DigitalArt] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-02-18T11:47:19.235+05:30  INFO 20748 --- [DigitalArt] [           main] c.e.DigitalArt.DigitalArtApplication     : Started DigitalArtApplication in 5.011 seconds (process running for 5.387)

@@ -1,0 +1,478 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.example:DigitalArt >-----------------------
+[INFO] Building DigitalArt 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ DigitalArt ---
+[INFO] Deleting C:\Users\sanja\Downloads\DigitalArt\DigitalArt\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ DigitalArt ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ DigitalArt ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 60 source files with javac [debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/OrderController.java:[17,8] class UserController is public, should be declared in a file named UserController.java
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/UserController.java:[17,8] duplicate class: com.example.DigitalArt.Controller.UserController
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[26,52] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[27,102] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[29,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[30,31] cannot find symbol
+  symbol:   method getTitle()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[31,37] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[32,31] cannot find symbol
+  symbol:   method getPrice()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[33,34] cannot find symbol
+  symbol:   method getImageUrl()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[34,33] cannot find symbol
+  symbol:   method getArtType()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[47,33] cannot find symbol
+  symbol:   method getTitle()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[48,39] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[49,33] cannot find symbol
+  symbol:   method getPrice()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[50,36] cannot find symbol
+  symbol:   method getImageUrl()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[51,35] cannot find symbol
+  symbol:   method getArtType()
+  location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[95,31] cannot find symbol
+  symbol:   method getId()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[96,34] cannot find symbol
+  symbol:   method getTitle()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[97,40] cannot find symbol
+  symbol:   method getDescription()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[98,34] cannot find symbol
+  symbol:   method getPrice()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[99,37] cannot find symbol
+  symbol:   method getImageUrl()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[100,36] cannot find symbol
+  symbol:   method getArtType()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[101,38] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[102,35] cannot find symbol
+  symbol:   method getUser()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[103,37] cannot find symbol
+  symbol:   method getUser()
+  location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[27,52] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[28,102] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[31,20] cannot find symbol
+  symbol:   method getArtistId()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[32,53] cannot find symbol
+  symbol:   method getArtistId()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[34,103] cannot find symbol
+  symbol:   method getArtistId()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[37,52] cannot find symbol
+  symbol:   method builder()
+  location: class com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[38,37] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[39,32] cannot find symbol
+  symbol:   method getBudget()
+  location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[75,22] cannot find symbol
+  symbol:   method setStatus(com.example.DigitalArt.Entity.CustomRequestStatus)
+  location: variable customRequest of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[82,31] cannot find symbol
+  symbol:   method getId()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[83,40] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[84,35] cannot find symbol
+  symbol:   method getBudget()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[85,35] cannot find symbol
+  symbol:   method getStatus()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[86,35] cannot find symbol
+  symbol:   method getUser()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[87,37] cannot find symbol
+  symbol:   method getUser()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[88,20] cannot find symbol
+  symbol:   method getArtist()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[89,41] cannot find symbol
+  symbol:   method getArtist()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[90,43] cannot find symbol
+  symbol:   method getArtist()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[92,38] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[30,52] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[31,102] cannot find symbol
+  symbol:   method getUserId()
+  location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[33,61] cannot find symbol
+  symbol:   method getArtworkId()
+  location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[35,100] cannot find symbol
+  symbol:   method getArtworkId()
+  location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[37,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[73,14] cannot find symbol
+  symbol:   method setStatus(com.example.DigitalArt.Entity.OrderStatus)
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[80,29] cannot find symbol
+  symbol:   method getId()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[81,36] cannot find symbol
+  symbol:   method getOrderDate()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[82,33] cannot find symbol
+  symbol:   method getStatus()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[83,33] cannot find symbol
+  symbol:   method getUser()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[84,35] cannot find symbol
+  symbol:   method getUser()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[85,36] cannot find symbol
+  symbol:   method getArtwork()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[86,39] cannot find symbol
+  symbol:   method getArtwork()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[87,32] cannot find symbol
+  symbol:   method getArtwork()
+  location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[25,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[29,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[30,30] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[31,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[32,34] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[33,30] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[42,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.DigitalArt.dto.LoginRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[45,18] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[45,47] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.example.DigitalArt.dto.LoginRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[71,29] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[72,30] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[73,33] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[74,29] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[90,28] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[91,30] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[92,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[93,30] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[94,35] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable user of type com.example.DigitalArt.Entity.User
+[INFO] 75 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.042 s
+[INFO] Finished at: 2026-02-18T10:35:45+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project DigitalArt: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/OrderController.java:[17,8] class UserController is public, should be declared in a file named UserController.java
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Controller/UserController.java:[17,8] duplicate class: com.example.DigitalArt.Controller.UserController
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[26,52] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[27,102] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[29,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[30,31] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[31,37] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[32,31] cannot find symbol
+[ERROR]   symbol:   method getPrice()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[33,34] cannot find symbol
+[ERROR]   symbol:   method getImageUrl()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[34,33] cannot find symbol
+[ERROR]   symbol:   method getArtType()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[47,33] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[48,39] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[49,33] cannot find symbol
+[ERROR]   symbol:   method getPrice()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[50,36] cannot find symbol
+[ERROR]   symbol:   method getImageUrl()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[51,35] cannot find symbol
+[ERROR]   symbol:   method getArtType()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.ArtworkRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[95,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[96,34] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[97,40] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[98,34] cannot find symbol
+[ERROR]   symbol:   method getPrice()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[99,37] cannot find symbol
+[ERROR]   symbol:   method getImageUrl()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[100,36] cannot find symbol
+[ERROR]   symbol:   method getArtType()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[101,38] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[102,35] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/ArtworkServiceImpl.java:[103,37] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable artwork of type com.example.DigitalArt.Entity.Artwork
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[27,52] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[28,102] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[31,20] cannot find symbol
+[ERROR]   symbol:   method getArtistId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[32,53] cannot find symbol
+[ERROR]   symbol:   method getArtistId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[34,103] cannot find symbol
+[ERROR]   symbol:   method getArtistId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[37,52] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[38,37] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[39,32] cannot find symbol
+[ERROR]   symbol:   method getBudget()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.CustomRequestRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[75,22] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.example.DigitalArt.Entity.CustomRequestStatus)
+[ERROR]   location: variable customRequest of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[82,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[83,40] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[84,35] cannot find symbol
+[ERROR]   symbol:   method getBudget()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[85,35] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[86,35] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[87,37] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[88,20] cannot find symbol
+[ERROR]   symbol:   method getArtist()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[89,41] cannot find symbol
+[ERROR]   symbol:   method getArtist()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[90,43] cannot find symbol
+[ERROR]   symbol:   method getArtist()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/CustomRequestServiceImpl.java:[92,38] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable request of type com.example.DigitalArt.Entity.CustomRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[30,52] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[31,102] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[33,61] cannot find symbol
+[ERROR]   symbol:   method getArtworkId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[35,100] cannot find symbol
+[ERROR]   symbol:   method getArtworkId()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.OrderRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[37,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[73,14] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.example.DigitalArt.Entity.OrderStatus)
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[80,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[81,36] cannot find symbol
+[ERROR]   symbol:   method getOrderDate()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[82,33] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[83,33] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[84,35] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[85,36] cannot find symbol
+[ERROR]   symbol:   method getArtwork()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[86,39] cannot find symbol
+[ERROR]   symbol:   method getArtwork()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/OrderServiceImpl.java:[87,32] cannot find symbol
+[ERROR]   symbol:   method getArtwork()
+[ERROR]   location: variable order of type com.example.DigitalArt.Entity.Order
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[25,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[29,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[30,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[31,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[32,34] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[33,30] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[42,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.LoginRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[45,18] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[45,47] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.LoginRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[71,29] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[72,30] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[73,33] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[74,29] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.example.DigitalArt.dto.RegisterRequest
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[90,28] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[91,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[92,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[93,30] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] /C:/Users/sanja/Downloads/DigitalArt/DigitalArt/src/main/java/com/example/DigitalArt/Services/impl/UserServiceImpl.java:[94,35] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable user of type com.example.DigitalArt.Entity.User
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

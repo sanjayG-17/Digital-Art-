@@ -1,0 +1,23 @@
+/* RegisterForm reuses all LoginForm AUTH styles from LoginForm.css and index.css */
+/* This file adds register-specific overrides only */
+
+/* The register form imports LoginForm.css, so auth-overlay, auth-card, etc. all apply */
+/* Additional fields for register */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+}
+
+@media (max-width: 480px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
